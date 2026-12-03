@@ -29,7 +29,7 @@
     "jspdf": "4.2.1",
     "print-js": "1.6.0",
     "scrypt-js": "3.0.1",
-    "vue": "3.5.45",
+    "vue": "3.5.46",
     "vue-router": "5.4.0"
   },
   "devDependencies": {
@@ -38,8 +38,8 @@
     "@tailwindcss/postcss": "4.3.5",
     "@theqrl/wallet-helpers": "4.0.0",
     "@vitejs/plugin-vue": "6.0.11",
-    "@vue/compiler-sfc": "3.5.45",
-    "daisyui": "5.8.1",
+    "@vue/compiler-sfc": "3.5.46",
+    "daisyui": "5.8.2",
     "eslint": "10.15.0",
     "eslint-plugin-vue": "10.12.1",
     "globals": "17.14.0",
