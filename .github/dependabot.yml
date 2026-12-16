@@ -10,10 +10,10 @@ updates:
     cooldown:
       default-days: 7
     ignore:
-      # 5.5.x writes scroll state to sessionStorage unconditionally, breaking
+      # 5.5+ writes scroll state to sessionStorage unconditionally, breaking
       # the storage-free contract checked by both browser test suites.
       - dependency-name: 'vue-router'
-        versions: ['5.5.x']
+        versions: ['>=5.5.0']
     groups:
       dev-dependencies:
         patterns:

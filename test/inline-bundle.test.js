@@ -8,6 +8,13 @@ test('replaceScript inlines the matching script and neutralises closing tags', (
   assert.equal(out, '<head><script type="module" crossorigin>a("\\x3C/script>");b("\\x3C!--");c(void 0)</script></head>');
 });
 
+test('replaceScript removes the Vite 8.4 preload marker and its hash', () => {
+  const html = '<script src="./index.js"></script>';
+  const marker = '__VITE_PRELOAD__6963e9162cb98466d9c565ec6df4767c';
+  assert.equal(replaceScript(html, 'index.js', `load(${marker}, import.meta.url)`),
+    '<script>load(void 0, import.meta.url)</script>');
+});
+
 test('replaceScript treats the filename literally and leaves other scripts alone', () => {
   const html = '<script src="./indexXabc.js"></script>';
   assert.equal(replaceScript(html, 'index.abc.js', 'x'), html);
